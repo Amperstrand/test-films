@@ -118,3 +118,14 @@ complete manuscript for a generic two-party protocol handshake.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## The boundary, sharpened (owner, 2026-12-01)
+
+The dividing line is specificity, not file type. Project side:
+the film, its casts, narration bank, storyboard, and article —
+anything that IS this story. Video-project side: renderers,
+generalized prompts, manuscript templates, tools, methodology —
+anything that could serve a film about a different project
+unchanged. Narration splits along the same line: a script's
+content belongs to its project; the ELI5/junior/senior
+layering conventions belong here.
