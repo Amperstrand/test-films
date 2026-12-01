@@ -12,6 +12,20 @@ It collects the lessons we earned while building this capability across
 many projects, distilled so any team (humans or AI agents) can adopt the
 practice without re-earning them.
 
+## The two tool families
+
+1. **Chrome + narration** (tools/record-film.sh, narrate-film.sh):
+   record a real run, narrate it over the timeline its chrome
+   emits.
+2. **Cast pipeline** (tools/cast-pipeline/, docs/cast-pipeline.md):
+   render films from asciinema CASTS — scripted terminal
+   transcripts — with an audio-aware renderer and a narration
+   bank. Added 2026-12-01 from the bidbook glass-of-water film.
+
+**The org rule (2026-12-01):** videos belong to the projects
+they document; the video TOOLING belongs here. This repo is the
+single video project — project-agnostic by design.
+
 ## Why films from tests
 
 We do a lot of AI-assisted ("vibe") coding.
